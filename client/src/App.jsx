@@ -13,7 +13,7 @@ import ProductDetails from './pages/ProductDetails';
 import Cart from './pages/Cart';
 
 
-import Checkout from './pages/Checkout';
+import Checkout from './pages/checkout.jsx';
 
 
 import AddAddress from './pages/AddAddress';
