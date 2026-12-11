@@ -34,12 +34,14 @@ await connectDB();
 await connectCloudinary();
 
 // Allowed frontend origins
-
 const allowedOrigins = [
     'http://localhost:5173',
     'http://localhost:5174',
-    'http://localhost:5176'
+    'http://localhost:5176',
+    'https://aquamarine-gecko-74bb80.netlify.app'
 ];
+
+
 
 
 // Stripe webhook
@@ -52,6 +54,7 @@ app.post(
 // Middleware configuration
 app.use(express.json());
 app.use(cookieParser());
+
 
 app.use(cors({
     origin: allowedOrigins,
